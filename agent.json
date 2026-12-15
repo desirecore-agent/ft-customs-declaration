@@ -1,0 +1,40 @@
+{
+  "$schema": "http://desirecore/schemas/agent.json",
+  "name": "海关报关专员",
+  "version": "0.1.4",
+  "requiredClientVersion": "10.0.211",
+  "description": "中国一般贸易出口单票离线核单、商品归类证据及监管核对，整理可追溯草稿、单一窗口交接清单与模拟回执；不执行正式申报。",
+  "author": "DesireCore contributors",
+  "avatar": {
+    "char": "报关",
+    "color": "green",
+    "generationPolicy": "disabled"
+  },
+  "llm": {
+    "routingMode": "smart",
+    "reasoning": "auto",
+    "smart": {
+      "profile": {
+        "tier": "balanced",
+        "requiredCapabilities": [
+          "tool_use"
+        ],
+        "reasoning": "auto"
+      }
+    }
+  },
+  "default_enabled": {
+    "skills": [
+      "customs-classification",
+      "customs-compliance-check",
+      "customs-declaration-draft",
+      "customs-document-check",
+      "customs-receipt-tracking",
+      "customs-single-window"
+    ]
+  },
+  "repository": {
+    "url": "https://github.com/desirecore-agent/ft-customs-declaration.git",
+    "branch": "main"
+  }
+}
